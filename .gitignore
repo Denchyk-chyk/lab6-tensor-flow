@@ -1,0 +1,14 @@
+# залежності
+node_modules/
+
+# змінні середовища
+.env
+
+# логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# кеш
+.cache/
+dist/
